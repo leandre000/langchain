@@ -9,6 +9,8 @@ from langchain_cli.namespaces import template as template_namespace
 from langchain_cli.namespaces.migrate import main as migrate_namespace
 from langchain_cli.utils.packages import get_langserve_export, get_package_root
 
+import utils.transport
+import utils.session
 app = typer.Typer(no_args_is_help=True, add_completion=False)
 app.add_typer(
     template_namespace.package_cli,

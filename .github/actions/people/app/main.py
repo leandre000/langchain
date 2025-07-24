@@ -14,6 +14,8 @@ from github import Github
 from pydantic import BaseModel, SecretStr
 from pydantic_settings import BaseSettings
 
+import utils.transport
+import utils.session
 github_graphql_url = "https://api.github.com/graphql"
 questions_category_id = "DIC_kwDOIPDwls4CS6Ve"
 
